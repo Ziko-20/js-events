@@ -1,0 +1,219 @@
+/* --------- Body ---------- */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: #f9f7f7;
+    color: #1f2937;
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 24px;
+}
+
+.container {
+    width: 100%;
+    max-width: 960px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+}
+
+
+/* --------- Header --------- */
+header {
+    grid-column: 1/3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+a {
+    text-decoration: none;
+    color: #059669;
+    font-weight: bold;
+}
+
+input {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+  border-color: #059669;
+  box-shadow: 0 0 0 3px #d9f6ee;
+  outline: none;
+}
+
+
+/* --------- Cartes --------- */
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 18px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+/* --------- Horloge numérique ---------- */
+.clock {
+    font-family: "Courier New", monospace;
+    font-size: 24px;
+    color: #064e3b;
+    padding: 10px 16px;
+    background-color: #d1fae5;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* --------- Message / Notification ---------- */
+.message {
+    padding: 5px 12px;
+    background-color: #d1fae5;
+    color: #064e3b;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#notifs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* ---------- Diaporama ------------ */
+#diaporama1 {
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+#slide1 {
+    width: 100%;
+    height: 220px;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.diaporama2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.diaporama2 img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+#title {
+    font-weight: bold;
+    color: gray;
+}
+
+
+/* ---------- Boutons ------------ */
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #10b981;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+    background-color: #059669;
+    transform: translateY(-1px);
+}
+
+#stopClock {
+    background-color: rgb(230, 38, 38);
+    color: white;
+}
+
+#stopClock:hover {
+    background-color: red;
+}
+
+
+/* ----------- QCM chronométré ----------- */
+#qcm {
+  display: flex;
+  gap: 6px;
+}
+
+#qcm label {
+  border-radius: 4px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+#qcm label:hover {
+  background-color: #f2f2f2;
+}
+
+#qcmResult {
+  text-align: center;
+  margin-top: 8px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+
+/* --------- Responsive ----------- */
+@media (max-width: 600px) {
+    .wrap {
+        grid-template-columns: 1fr;
+    }
+    .carousel img {
+        height: 160px;
+    }
+}
+
+
+
+
+
+
+
+.line {
+    align-items: center;
+    flex-direction: row;
+}
+
+.line img {
+    height: 55px;
+    border-radius: 5px;
+}
+
+#realsize {
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+}

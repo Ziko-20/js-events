@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>TP2 - JavaScript</title>
+        <script src="scriptTp2.js" defer></script>
+        <link rel="stylesheet" href="styleTp2.css">
+    </head>
+    <body>
+        <div class="container">
+            <!-- Header -->
+            <header>
+                <h1>TP2 - JavaScript</h1>
+                <section style="display: flex; gap: 30px;">
+                    <a href="#">Home</a>
+                    <a href="#">Timers</a>
+                    <a href="#">Contact Us</a>
+                </section>
+                <section style="display: flex; align-items: center; gap: 10px;">
+                    <a href="#"><img src="./images/search.png" alt="Rechercher" width="20"></a>
+                    <input type="search" placeholder="Rechercher...">
+                </section>
+            </header>
+            
+            <!-- Diaporama 1 -->
+            <div class="card" id="diaporama1">
+                <strong>1. Diaporama cliquable</strong>
+                <img id="slide1" src="./images/paysage-10.jpg" alt="slide">
+            </div>
+
+            <!-- Diaporama 2 -->
+            <div class="card">
+                <strong>2. Diaporama automatique avec boutons</strong>
+                <div>Image automatique qui change toutes les 2sec</div>
+                <div class="diaporama2" style="margin-top:10px">
+                    <button id="previousBtn">&lt;&lt;</button>
+                    <img id="slide2" src="./images/paysage-1.jpg" alt="Paysage">
+                    <button id="nextBtn">&gt;&gt;</button>
+                </div>
+                <span id="title">Titre d'image</span>
+            </div>
+
+            <!-- Message -->
+            <div class="card">
+                <strong>3. Message différé</strong>
+                <div>Un message s'affiche lettre par lettre après un certain délai.</div>
+                <div id="delayedMsg" class="message"></div>
+            </div>
+
+            <!-- Notification -->
+            <div class="card">
+                <strong>4. Notification</strong>
+                <div>Appuyez pour afficher la notification, qui disparaît ensuite au bout de 3sec.</div>
+                <div id="notifs">
+                    <button id="show">Appuyer</button>
+                </div>
+            </div>
+
+            <!-- Horloge -->
+            <div class="card">
+                <strong>5. Horloge numérique</strong>
+                <div id="clock" class="clock">--:--:--</div>
+                <div style="margin-top:10px">
+                    <button id="stopClock">Arrêter</button>
+                    <button id="startClock">Relancer</button>
+                </div>
+            </div>
+
+            <!-- QCM -->
+            <div class="card">
+                <strong>6. QCM chronométré</strong>
+                <span>Quelle méthode permet d'exécuter une fonction à intervalle régulier ?</span> 
+                <form id="qcm">
+                    <label><input type="radio" class="qst" name="q1" value="timeout"> setTimeout()</label>
+                    <label><input type="radio" class="qst ok" name="q1" value="interval"> setInterval()</label>
+                    <label><input type="radio" class="qst" name="q1" value="delay"> delay()</label>
+                </form>
+                <span id="qcmResult">---</span>
+            </div>
+        </div>
+    </body>
+</html>
